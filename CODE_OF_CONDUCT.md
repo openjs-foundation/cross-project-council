@@ -1,4 +1,4 @@
-# OpenJS Foundation Code of Conduct
+ # OpenJS Foundation Code of Conduct
 
 ## Report an incident
 
