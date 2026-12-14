@@ -167,10 +167,10 @@ Each Impact Project may appoint 2 representatives to the CPC as outlined in the 
 
 ### Community Voting Members
 According to the CPC Charter, up to five regular members can be elected as Community Voting Members. These five regular members elected as voting members are currently:
+- Beth Griggs (@BethGriggs, IBM)
 - Chris de Almeida (@ctpip, IBM)
 - Ethan Arrowood (@ethan-arrowood, Harper)
 - Jean Burellier (@sheplu, Mistral)
-- Beth Griggs (@BethGriggs, IBM)
 - Nathan Walker (@NathanWalker, nStudio)
 
 #### Working Group Representatives
